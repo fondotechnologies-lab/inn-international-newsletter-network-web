@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INN: The World. Informed.</title>
+<meta name="description" content="International Newsletter Network. Free international news.">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<div class="wrap">
+<header>
+  <div class="top"><span id="date"></span>
+    <form role="search"><input name="q" type="search" placeholder="Search INN" aria-label="Search INN"></form></div>
+  <a class="plate" href="./"><img src="inn-logo.jpg" alt="INN, International Newsletter Network"></a>
+  <p class="tag">The World. Informed.</p>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+<p id="demo" hidden>Demonstration layout. These are placeholders, not news.</p>
+<main id="main" aria-live="polite">Loading the news…</main>
+<footer>International Newsletter Network. Free to read.</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body></html>
